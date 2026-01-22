@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-2 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-3 {
+        fill: #231f20;
+      }
+
+      .cls-4 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        font-family: Caveat-Regular, Caveat;
+        font-size: 95.79px;
+        font-variation-settings: 'wght' 400;
+      }
+
+      .cls-5, .cls-6, .cls-7 {
+        fill: #009444;
+      }
+
+      .cls-8 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        font-size: 20.75px;
+      }
+
+      .cls-6, .cls-7 {
+        font-family: SourceSansRoman-Bold, 'Source Sans Variable';
+        font-variation-settings: 'wght' 700;
+        font-weight: 700;
+      }
+
+      .cls-7 {
+        font-size: 102.31px;
+      }
+
+      .cls-9 {
+        letter-spacing: -.02em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <rect class="cls-3" x="0" y="0" width="300" height="300" rx="150" ry="150"/>
+      <g>
+        <text class="cls-5" transform="translate(94.4 163.74) scale(.99 1)"><tspan x="0" y="0">omar</tspan></text>
+        <text class="cls-7" transform="translate(22.32 187.18) scale(.44 1)"><tspan x="0" y="0">&lt;/&gt;</tspan></text>
+        <text class="cls-6" transform="translate(103.52 187.19) scale(.63 1)"><tspan x="0" y="0">unlock </tspan><tspan class="cls-4" x="66.33" y="0">y</tspan><tspan class="cls-8" x="76.97" y="0">our digi</tspan><tspan class="cls-9" x="147.12" y="0">t</tspan><tspan x="154.65" y="0">al p</tspan><tspan class="cls-2" x="187.56" y="0">o</tspan><tspan class="cls-1" x="198.54" y="0">t</tspan><tspan x="206.11" y="0">ential</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
